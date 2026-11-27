@@ -79,7 +79,7 @@ async fn fake_kubelet(client: &kube::Client, timeout: Duration) {
         )
         .await
         .unwrap();
-    let template = deployment.spec.unwrap().template;
+    let template = deployment.spec.template;
     let meta = template.metadata.unwrap_or_default();
     let pods: Api<Pod> = Api::namespaced(client.clone(), "default");
     let pod: Pod = serde_json::from_value(json!({

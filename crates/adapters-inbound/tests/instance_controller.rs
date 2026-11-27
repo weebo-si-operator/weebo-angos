@@ -114,7 +114,7 @@ async fn an_instance_is_deployed_from_its_two_layers() {
         .get("reg")
         .await
         .unwrap();
-    let template = deployment.spec.unwrap().template;
+    let template = deployment.spec.template;
     assert_eq!(
         template.metadata.unwrap().annotations.unwrap()[api::annotations::BOOT_HASH],
         boot_hash

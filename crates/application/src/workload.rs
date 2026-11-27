@@ -590,7 +590,7 @@ fn deployment(input: &WorkloadInput<'_>, role: Role) -> Deployment {
     container.args = Some(args);
     Deployment {
         metadata: meta(input, name, role.as_str()),
-        spec: Some(DeploymentSpec {
+        spec: DeploymentSpec {
             replicas: Some(replicas),
             selector: LabelSelector {
                 match_labels: Some(selector),
@@ -628,7 +628,7 @@ fn deployment(input: &WorkloadInput<'_>, role: Role) -> Deployment {
                 }),
             },
             ..Default::default()
-        }),
+        },
         ..Default::default()
     }
 }
