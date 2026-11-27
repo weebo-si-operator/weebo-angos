@@ -58,7 +58,6 @@ anyhow = "1"
 clap = { version = "4", features = ["derive", "env"] }
 async-trait = "0.1"
 uuid = { version = "1", features = ["v4"] }
-futures = "0.3"
 # The configuration model of Angos and its validation (domain).
 toml = "1"
 regex = "1"
