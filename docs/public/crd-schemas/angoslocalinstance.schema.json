@@ -65,9 +65,11 @@
                 "nullable": true,
                 "properties": {
                   "key": {
+                    "description": "The key in the `Secret`'s `data` holding the value.",
                     "type": "string"
                   },
                   "name": {
+                    "description": "The `Secret`'s `metadata.name`, in the CR's own namespace.",
                     "type": "string"
                   }
                 },
@@ -99,9 +101,11 @@
                 "nullable": true,
                 "properties": {
                   "key": {
+                    "description": "The key in the `Secret`'s `data` holding the value.",
                     "type": "string"
                   },
                   "name": {
+                    "description": "The `Secret`'s `metadata.name`, in the CR's own namespace.",
                     "type": "string"
                   }
                 },
@@ -170,9 +174,11 @@
                         "nullable": true,
                         "properties": {
                           "key": {
+                            "description": "The key in the `Secret`'s `data` holding the value.",
                             "type": "string"
                           },
                           "name": {
+                            "description": "The `Secret`'s `metadata.name`, in the CR's own namespace.",
                             "type": "string"
                           }
                         },
@@ -226,9 +232,11 @@
               "nullable": true,
               "properties": {
                 "key": {
+                  "description": "The key in the `Secret`'s `data` holding the value.",
                   "type": "string"
                 },
                 "name": {
+                  "description": "The `Secret`'s `metadata.name`, in the CR's own namespace.",
                   "type": "string"
                 }
               },
@@ -288,9 +296,11 @@
                 "nullable": true,
                 "properties": {
                   "key": {
+                    "description": "The key in the `Secret`'s `data` holding the value.",
                     "type": "string"
                   },
                   "name": {
+                    "description": "The `Secret`'s `metadata.name`, in the CR's own namespace.",
                     "type": "string"
                   }
                 },
@@ -355,9 +365,11 @@
                         "nullable": true,
                         "properties": {
                           "key": {
+                            "description": "The key in the `Secret`'s `data` holding the value.",
                             "type": "string"
                           },
                           "name": {
+                            "description": "The `Secret`'s `metadata.name`, in the CR's own namespace.",
                             "type": "string"
                           }
                         },
@@ -434,9 +446,11 @@
               "description": "The `redis://` URL (credentials included), in a Secret of the\nnamespace labelled `angos.weebo.io/credential: \"true\"`.",
               "properties": {
                 "key": {
+                  "description": "The key in the `Secret`'s `data` holding the value.",
                   "type": "string"
                 },
                 "name": {
+                  "description": "The `Secret`'s `metadata.name`, in the CR's own namespace.",
                   "type": "string"
                 }
               },
@@ -566,9 +580,11 @@
                     "nullable": true,
                     "properties": {
                       "key": {
+                        "description": "The key in the `Secret`'s `data` holding the value.",
                         "type": "string"
                       },
                       "name": {
+                        "description": "The `Secret`'s `metadata.name`, in the CR's own namespace.",
                         "type": "string"
                       }
                     },
@@ -599,9 +615,11 @@
             "description": "The bearer token Angos sends, from a Secret labelled\n`angos.weebo.io/credential: \"true\"`.",
             "properties": {
               "key": {
+                "description": "The key in the `Secret`'s `data` holding the value.",
                 "type": "string"
               },
               "name": {
+                "description": "The `Secret`'s `metadata.name`, in the CR's own namespace.",
                 "type": "string"
               }
             },
@@ -1252,9 +1270,11 @@
                   "nullable": true,
                   "properties": {
                     "key": {
+                      "description": "The key in the `Secret`'s `data` holding the value.",
                       "type": "string"
                     },
                     "name": {
+                      "description": "The `Secret`'s `metadata.name`, in the CR's own namespace.",
                       "type": "string"
                     }
                   },
@@ -1286,9 +1306,11 @@
           "nullable": true,
           "properties": {
             "key": {
+              "description": "The key in the `Secret`'s `data` holding the value.",
               "type": "string"
             },
             "name": {
+              "description": "The `Secret`'s `metadata.name`, in the CR's own namespace.",
               "type": "string"
             }
           },
@@ -1366,9 +1388,11 @@
               "nullable": true,
               "properties": {
                 "key": {
+                  "description": "The key in the `Secret`'s `data` holding the value.",
                   "type": "string"
                 },
                 "name": {
+                  "description": "The `Secret`'s `metadata.name`, in the CR's own namespace.",
                   "type": "string"
                 }
               },
@@ -1897,9 +1921,11 @@
               "nullable": true,
               "properties": {
                 "key": {
+                  "description": "The key in the `Secret`'s `data` holding the value.",
                   "type": "string"
                 },
                 "name": {
+                  "description": "The `Secret`'s `metadata.name`, in the CR's own namespace.",
                   "type": "string"
                 }
               },

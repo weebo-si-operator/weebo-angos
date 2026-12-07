@@ -134,15 +134,15 @@ spec:
 
 | Field | Type | Required | Default | Description |
 | --- | --- | --- | --- | --- |
-| `key` | `string` | yes |  |  |
-| `name` | `string` | yes |  |  |
+| `key` | `string` | yes |  | The key in the `Secret`'s `data` holding the value. |
+| `name` | `string` | yes |  | The `Secret`'s `metadata.name`, in the CR's own namespace. |
 
 ### `spec.auth.oidc[].issuerFrom` [#spec.auth.oidc.issuerFrom]
 
 | Field | Type | Required | Default | Description |
 | --- | --- | --- | --- | --- |
-| `key` | `string` | yes |  |  |
-| `name` | `string` | yes |  |  |
+| `key` | `string` | yes |  | The key in the `Secret`'s `data` holding the value. |
+| `name` | `string` | yes |  | The `Secret`'s `metadata.name`, in the CR's own namespace. |
 
 ### `spec.auth.oidc[].tls` [#spec.auth.oidc.tls]
 
@@ -173,8 +173,8 @@ spec:
 
 | Field | Type | Required | Default | Description |
 | --- | --- | --- | --- | --- |
-| `key` | `string` | yes |  |  |
-| `name` | `string` | yes |  |  |
+| `key` | `string` | yes |  | The key in the `Secret`'s `data` holding the value. |
+| `name` | `string` | yes |  | The `Secret`'s `metadata.name`, in the CR's own namespace. |
 
 ### `spec.auth.tokenService` [#spec.auth.tokenService]
 
@@ -188,8 +188,8 @@ spec:
 
 | Field | Type | Required | Default | Description |
 | --- | --- | --- | --- | --- |
-| `key` | `string` | yes |  |  |
-| `name` | `string` | yes |  |  |
+| `key` | `string` | yes |  | The key in the `Secret`'s `data` holding the value. |
+| `name` | `string` | yes |  | The `Secret`'s `metadata.name`, in the CR's own namespace. |
 
 ### `spec.auth.webhooks[]` [#spec.auth.webhooks]
 
@@ -220,8 +220,8 @@ spec:
 
 | Field | Type | Required | Default | Description |
 | --- | --- | --- | --- | --- |
-| `key` | `string` | yes |  |  |
-| `name` | `string` | yes |  |  |
+| `key` | `string` | yes |  | The key in the `Secret`'s `data` holding the value. |
+| `name` | `string` | yes |  | The `Secret`'s `metadata.name`, in the CR's own namespace. |
 
 ### `spec.auth.webhooks[].tls` [#spec.auth.webhooks.tls]
 
@@ -252,8 +252,8 @@ spec:
 
 | Field | Type | Required | Default | Description |
 | --- | --- | --- | --- | --- |
-| `key` | `string` | yes |  |  |
-| `name` | `string` | yes |  |  |
+| `key` | `string` | yes |  | The key in the `Secret`'s `data` holding the value. |
+| `name` | `string` | yes |  | The `Secret`'s `metadata.name`, in the CR's own namespace. |
 
 ### `spec.cache` [#spec.cache]
 
@@ -272,8 +272,8 @@ spec:
 
 | Field | Type | Required | Default | Description |
 | --- | --- | --- | --- | --- |
-| `key` | `string` | yes |  |  |
-| `name` | `string` | yes |  |  |
+| `key` | `string` | yes |  | The key in the `Secret`'s `data` holding the value. |
+| `name` | `string` | yes |  | The `Secret`'s `metadata.name`, in the CR's own namespace. |
 
 ### `spec.eventWebhooks[]` [#spec.eventWebhooks]
 
@@ -319,15 +319,15 @@ spec:
 
 | Field | Type | Required | Default | Description |
 | --- | --- | --- | --- | --- |
-| `key` | `string` | yes |  |  |
-| `name` | `string` | yes |  |  |
+| `key` | `string` | yes |  | The key in the `Secret`'s `data` holding the value. |
+| `name` | `string` | yes |  | The `Secret`'s `metadata.name`, in the CR's own namespace. |
 
 ### `spec.eventWebhooks[].tokenSecretRef` [#spec.eventWebhooks.tokenSecretRef]
 
 | Field | Type | Required | Default | Description |
 | --- | --- | --- | --- | --- |
-| `key` | `string` | yes |  |  |
-| `name` | `string` | yes |  |  |
+| `key` | `string` | yes |  | The key in the `Secret`'s `data` holding the value. |
+| `name` | `string` | yes |  | The `Secret`'s `metadata.name`, in the CR's own namespace. |
 
 ### `spec.global` [#spec.global]
 
@@ -538,15 +538,15 @@ spec:
 
 | Field | Type | Required | Default | Description |
 | --- | --- | --- | --- | --- |
-| `key` | `string` | yes |  |  |
-| `name` | `string` | yes |  |  |
+| `key` | `string` | yes |  | The key in the `Secret`'s `data` holding the value. |
+| `name` | `string` | yes |  | The `Secret`'s `metadata.name`, in the CR's own namespace. |
 
 ### `spec.scan.tokenSecretRef` [#spec.scan.tokenSecretRef]
 
 | Field | Type | Required | Default | Description |
 | --- | --- | --- | --- | --- |
-| `key` | `string` | yes |  |  |
-| `name` | `string` | yes |  |  |
+| `key` | `string` | yes |  | The key in the `Secret`'s `data` holding the value. |
+| `name` | `string` | yes |  | The `Secret`'s `metadata.name`, in the CR's own namespace. |
 
 ### `spec.server` [#spec.server]
 
@@ -575,8 +575,8 @@ spec:
 
 | Field | Type | Required | Default | Description |
 | --- | --- | --- | --- | --- |
-| `key` | `string` | yes |  |  |
-| `name` | `string` | yes |  |  |
+| `key` | `string` | yes |  | The key in the `Secret`'s `data` holding the value. |
+| `name` | `string` | yes |  | The `Secret`'s `metadata.name`, in the CR's own namespace. |
 
 ### `spec.service` [#spec.service]
 
@@ -763,8 +763,8 @@ spec:
 
 | Field | Type | Required | Default | Description |
 | --- | --- | --- | --- | --- |
-| `key` | `string` | yes |  |  |
-| `name` | `string` | yes |  |  |
+| `key` | `string` | yes |  | The key in the `Secret`'s `data` holding the value. |
+| `name` | `string` | yes |  | The `Secret`'s `metadata.name`, in the CR's own namespace. |
 
 ### `spec.worker` [#spec.worker]
 
