@@ -2,6 +2,17 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v0.6.0](https://github.com/weebo-si-operator/weebo-angos/compare/4ac714c47467ab65bea5d1ade5f3458309eead56..v0.6.0) - 2026-12-07
+#### Build system
+- ![BREAKING](https://img.shields.io/badge/BREAKING-red) (**deps**) move to weebo-operator-kit v0.38.0 - ([5ca9b50](https://github.com/weebo-si-operator/weebo-angos/commit/5ca9b50839340cd4ddc22ad54efa72ebfc87b7d1)) - Max Batleforc, Claude Opus 5.5
+#### Miscellaneous Chores
+- (**deps**) weebo-operator-kit v0.34.0 (allow-list patterns per dimension) - ([d536aa1](https://github.com/weebo-si-operator/weebo-angos/commit/d536aa1e324f4d465615a67926dd99c34d92964e)) - Max Batleforc, Claude Fable 5.2
+- (**deps**) drop unused dependencies, clear cargo warnings - ([3ca62d3](https://github.com/weebo-si-operator/weebo-angos/commit/3ca62d32c3028476a08f4925672180a7009a9ae5)) - Max Batleforc, Claude Opus 5.5
+- (**deps**) weebo-operator-kit v0.33.0 (kube 5, k8s-openapi 0.29) - ([c624f4e](https://github.com/weebo-si-operator/weebo-angos/commit/c624f4ed5e566868368913113eb8f9a0064916eb)) - Max Batleforc, Claude Opus 5.5
+- (**deps**) mise upgrade - ([4ac714c](https://github.com/weebo-si-operator/weebo-angos/commit/4ac714c47467ab65bea5d1ade5f3458309eead56)) - Max Batleforc, Claude Opus 5.5
+
+- - -
+
 ## [v0.5.0](https://github.com/weebo-si-operator/weebo-angos/compare/6c5090362d4009605cb9e5d0d292e5ae20ed9c26..v0.5.0) - 2026-11-14
 #### Features
 - (**chart**) networkPolicy.kind CiliumNetworkPolicy (kit v0.32.0) - ([a176f04](https://github.com/weebo-si-operator/weebo-angos/commit/a176f040bf7106b9ec670610a2c91d33470e21a3)) - Max Batleforc, Claude Opus 5.5
