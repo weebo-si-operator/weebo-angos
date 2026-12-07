@@ -99,8 +99,10 @@ spec:
                           nullable: true
                           properties:
                             key:
+                              description: The key in the `Secret`'s `data` holding the value.
                               type: string
                             name:
+                              description: The `Secret`'s `metadata.name`, in the CR's own namespace.
                               type: string
                           required:
                           - key
@@ -130,8 +132,10 @@ spec:
                           nullable: true
                           properties:
                             key:
+                              description: The key in the `Secret`'s `data` holding the value.
                               type: string
                             name:
+                              description: The `Secret`'s `metadata.name`, in the CR's own namespace.
                               type: string
                           required:
                           - key
@@ -189,8 +193,10 @@ spec:
                                   nullable: true
                                   properties:
                                     key:
+                                      description: The key in the `Secret`'s `data` holding the value.
                                       type: string
                                     name:
+                                      description: The `Secret`'s `metadata.name`, in the CR's own namespace.
                                       type: string
                                   required:
                                   - key
@@ -230,8 +236,10 @@ spec:
                         nullable: true
                         properties:
                           key:
+                            description: The key in the `Secret`'s `data` holding the value.
                             type: string
                           name:
+                            description: The `Secret`'s `metadata.name`, in the CR's own namespace.
                             type: string
                         required:
                         - key
@@ -287,8 +295,10 @@ spec:
                           nullable: true
                           properties:
                             key:
+                              description: The key in the `Secret`'s `data` holding the value.
                               type: string
                             name:
+                              description: The `Secret`'s `metadata.name`, in the CR's own namespace.
                               type: string
                           required:
                           - key
@@ -344,8 +354,10 @@ spec:
                                   nullable: true
                                   properties:
                                     key:
+                                      description: The key in the `Secret`'s `data` holding the value.
                                       type: string
                                     name:
+                                      description: The `Secret`'s `metadata.name`, in the CR's own namespace.
                                       type: string
                                   required:
                                   - key
@@ -398,8 +410,10 @@ spec:
                           namespace labelled `angos.weebo.io/credential: "true"`.
                         properties:
                           key:
+                            description: The key in the `Secret`'s `data` holding the value.
                             type: string
                           name:
+                            description: The `Secret`'s `metadata.name`, in the CR's own namespace.
                             type: string
                         required:
                         - key
@@ -513,8 +527,10 @@ spec:
                               nullable: true
                               properties:
                                 key:
+                                  description: The key in the `Secret`'s `data` holding the value.
                                   type: string
                                 name:
+                                  description: The `Secret`'s `metadata.name`, in the CR's own namespace.
                                   type: string
                               required:
                               - key
@@ -537,8 +553,10 @@ spec:
                         `angos.weebo.io/credential: "true"`.
                       properties:
                         key:
+                          description: The key in the `Secret`'s `data` holding the value.
                           type: string
                         name:
+                          description: The `Secret`'s `metadata.name`, in the CR's own namespace.
                           type: string
                       required:
                       - key
@@ -1088,8 +1106,10 @@ spec:
                             nullable: true
                             properties:
                               key:
+                                description: The key in the `Secret`'s `data` holding the value.
                                 type: string
                               name:
+                                description: The `Secret`'s `metadata.name`, in the CR's own namespace.
                                 type: string
                             required:
                             - key
@@ -1113,8 +1133,10 @@ spec:
                     nullable: true
                     properties:
                       key:
+                        description: The key in the `Secret`'s `data` holding the value.
                         type: string
                       name:
+                        description: The `Secret`'s `metadata.name`, in the CR's own namespace.
                         type: string
                     required:
                     - key
@@ -1187,8 +1209,10 @@ spec:
                         nullable: true
                         properties:
                           key:
+                            description: The key in the `Secret`'s `data` holding the value.
                             type: string
                           name:
+                            description: The `Secret`'s `metadata.name`, in the CR's own namespace.
                             type: string
                         required:
                         - key
@@ -1612,8 +1636,10 @@ spec:
                         nullable: true
                         properties:
                           key:
+                            description: The key in the `Secret`'s `data` holding the value.
                             type: string
                           name:
+                            description: The `Secret`'s `metadata.name`, in the CR's own namespace.
                             type: string
                         required:
                         - key
@@ -1792,15 +1818,20 @@ spec:
                   `Ready` and the advisories, carrying one of the operator's reason
                   codes.
                 items:
+                  description: One observation of the object's state, Kubernetes-style.
                   properties:
                     lastTransitionTime:
-                      description: Time is a wrapper around time.Time which supports correct marshaling to YAML and JSON.  Wrappers are provided for many of the factory methods that the time package offers.
+                      description: When `status` last changed.
                       format: date-time
                       nullable: true
                       type: string
                     message:
+                      description: 'Human-readable detail: what happened and, on a failure, what to do.'
                       type: string
                     observedGeneration:
+                      description: |-
+                        The `metadata.generation` of the spec this condition was computed
+                        from: older than the object's, the condition is stale.
                       format: int64
                       nullable: true
                       type: integer
@@ -1811,6 +1842,9 @@ spec:
                       description: '`"True"`, `"False"`, or `"Unknown"`.'
                       type: string
                     type:
+                      description: |-
+                        What the condition is about: `Ready`, or an advisory named after
+                        its reason code.
                       type: string
                   required:
                   - message
