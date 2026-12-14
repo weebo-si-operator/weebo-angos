@@ -2,6 +2,13 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v0.6.1](https://github.com/weebo-si-operator/weebo-angos/compare/3c985db6321314b2cc241e56202b26e2d4601b8d..v0.6.1) - 2026-12-14
+#### Bug Fixes
+- (**image**) core-runtime of 2026-12-14, glibc findings accepted - ([b7e4d37](https://github.com/weebo-si-operator/weebo-angos/commit/b7e4d375f5d9e8a24df2e72ae0284cfbd54768f8)) - Max Batleforc, Claude Opus 5.5
+- (**image**) core-runtime of 2026-12-02 (pam-libs CVE-2026-137898) - ([3c985db](https://github.com/weebo-si-operator/weebo-angos/commit/3c985db6321314b2cc241e56202b26e2d4601b8d)) - Max Batleforc, Claude Opus 5.5
+
+- - -
+
 ## [v0.6.0](https://github.com/weebo-si-operator/weebo-angos/compare/4ac714c47467ab65bea5d1ade5f3458309eead56..v0.6.0) - 2026-12-07
 #### Build system
 - ![BREAKING](https://img.shields.io/badge/BREAKING-red) (**deps**) move to weebo-operator-kit v0.38.0 - ([5ca9b50](https://github.com/weebo-si-operator/weebo-angos/commit/5ca9b50839340cd4ddc22ad54efa72ebfc87b7d1)) - Max Batleforc, Claude Opus 5.5
