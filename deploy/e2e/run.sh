@@ -157,11 +157,15 @@ pod_name() {
   kubectl -n team-a get pods -l app.kubernetes.io/instance=registry \
     --field-selector=status.phase=Running -o jsonpath='{.items[0].metadata.name}'
 }
-# Waits until the hot layer desired is the one every pod confirmed.
+# Waits until the hot layer desired is the one every pod confirmed. The
+# generation comes first: until the operator has seen the change, the two
+# hashes are still the previous ones, and equal.
 applied() {
   for _ in $(seq 1 120); do
+    seen="$(field '{.status.observedGeneration}')"
     hash="$(field '{.status.configHash}')"
-    [ -n "$hash" ] && [ "$hash" = "$(field '{.status.appliedConfigHash}')" ] && return 0
+    [ "$seen" = "$(field '{.metadata.generation}')" ] && [ -n "$hash" ] \
+      && [ "$hash" = "$(field '{.status.appliedConfigHash}')" ] && return 0
     sleep 2
   done
   fail "configuration $(field '{.status.configHash}') never confirmed: $(field '{.status.conditions}')"
