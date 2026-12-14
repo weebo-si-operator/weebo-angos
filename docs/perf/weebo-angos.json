@@ -1,29 +1,29 @@
 {
   "label": "weebo-angos",
-  "startup_secs": 0.101677823,
-  "shutdown_secs": 0.011681306,
+  "startup_secs": 0.10162721,
+  "shutdown_secs": 0.016812816,
   "background_api_requests_per_min": 20.0,
   "phases": [
     {
       "name": "startup",
       "kind": "idle",
-      "wall_secs": 30.030515056,
+      "wall_secs": 30.052323271,
       "usage": {
-        "samples": 120,
-        "rss_peak_mib": 25.3984375,
-        "rss_median_mib": 25.3984375,
-        "cpu_seconds": 0.009999999999999998,
-        "cpu_mean_millicores": 0.33613788516743437,
-        "cpu_peak_millicores": 39.946998960930614,
+        "samples": 121,
+        "rss_peak_mib": 26.05078125,
+        "rss_median_mib": 26.05078125,
+        "cpu_seconds": 0.0,
+        "cpu_mean_millicores": 0.0,
+        "cpu_peak_millicores": 0.0,
         "rss_slope_mib_per_min": 0.0,
-        "fds_max": 23,
-        "threads_max": 17
+        "fds_max": 20,
+        "threads_max": 5
       },
       "reconciles": 0.0,
       "reconcile_errors": 0.0,
       "reconcile_p95_secs": null,
-      "api_requests": 15.989828314666667,
-      "api_requests_per_min": 31.947160982452647,
+      "api_requests": 15.982558909666668,
+      "api_requests_per_min": 31.909464234513095,
       "api_top": [
         [
           "PUT leases",
@@ -52,31 +52,31 @@
     {
       "name": "warm-up burst",
       "kind": "load",
-      "wall_secs": 17.091835888,
+      "wall_secs": 19.347156212,
       "usage": {
-        "samples": 68,
-        "rss_peak_mib": 45.16015625,
-        "rss_median_mib": 43.7890625,
-        "cpu_seconds": 2.74,
-        "cpu_mean_millicores": 163.58479681714547,
-        "cpu_peak_millicores": 2565.503744396809,
-        "rss_slope_mib_per_min": 5.342024640212225,
-        "fds_max": 27,
-        "threads_max": 17
+        "samples": 77,
+        "rss_peak_mib": 39.22265625,
+        "rss_median_mib": 38.1015625,
+        "cpu_seconds": 6.36,
+        "cpu_mean_millicores": 334.7512767917403,
+        "cpu_peak_millicores": 2141.1236579790393,
+        "rss_slope_mib_per_min": 7.087516347143219,
+        "fds_max": 25,
+        "threads_max": 5
       },
-      "reconciles": 828.0,
-      "reconcile_errors": 619.0,
-      "reconcile_p95_secs": 0.0047846715328467146,
-      "api_requests": 1981.3027213706666,
-      "api_requests_per_min": 6955.260047032346,
+      "reconciles": 930.0,
+      "reconcile_errors": 729.0,
+      "reconcile_p95_secs": 0.009565602836879433,
+      "api_requests": 2198.5509479293332,
+      "api_requests_per_min": 6818.214285877395,
       "api_top": [
         [
           "PATCH angosrepositories",
-          1022.0
+          1123.0
         ],
         [
           "PATCH events",
-          421.0
+          529.0
         ],
         [
           "POST events",
@@ -88,52 +88,52 @@
         ],
         [
           "LIST angosrepositories",
-          40.0
+          37.0
         ],
         [
           "GET secrets",
-          26.0
+          29.0
         ],
         [
           "GET deployments",
-          24.0
+          28.0
         ],
         [
           "PATCH angoslocalinstances",
-          10.0
+          13.0
         ]
       ],
       "objects": 200,
-      "convergence_secs": 17.062079222
+      "convergence_secs": 19.298516173
     },
     {
       "name": "warm-up churn",
       "kind": "load",
-      "wall_secs": 16.726249757,
+      "wall_secs": 19.238848137,
       "usage": {
-        "samples": 67,
-        "rss_peak_mib": 47.3984375,
-        "rss_median_mib": 46.36328125,
-        "cpu_seconds": 2.9799999999999995,
-        "cpu_mean_millicores": 180.59939097204318,
-        "cpu_peak_millicores": 2673.600821987798,
-        "rss_slope_mib_per_min": 0.18379761645601733,
-        "fds_max": 27,
-        "threads_max": 17
+        "samples": 77,
+        "rss_peak_mib": 41.70703125,
+        "rss_median_mib": 41.57421875,
+        "cpu_seconds": 7.1899999999999995,
+        "cpu_mean_millicores": 378.42841204841176,
+        "cpu_peak_millicores": 2254.2835009473647,
+        "rss_slope_mib_per_min": 3.3747565105424284,
+        "fds_max": 25,
+        "threads_max": 5
       },
-      "reconciles": 803.0,
-      "reconcile_errors": 602.0,
-      "reconcile_p95_secs": 0.004773779724655819,
-      "api_requests": 1675.4245834143333,
-      "api_requests_per_min": 6010.04268531801,
+      "reconciles": 989.0,
+      "reconcile_errors": 787.0,
+      "reconcile_p95_secs": 0.009725871313672921,
+      "api_requests": 2059.587050621,
+      "api_requests_per_min": 6423.213186011958,
       "api_top": [
         [
           "PATCH angosrepositories",
-          1000.0
+          1185.0
         ],
         [
           "PATCH events",
-          804.0
+          989.0
         ],
         [
           "LIST angosrepositories",
@@ -141,48 +141,48 @@
         ],
         [
           "GET secrets",
-          13.0
+          17.0
         ],
         [
           "GET deployments",
-          12.0
+          16.0
         ],
         [
           "PATCH angoslocalinstances",
-          5.0
+          7.0
         ],
         [
           "APPLY secrets",
-          4.0
+          5.0
         ],
         [
           "PUT leases",
-          3.0
+          4.0
         ]
       ],
       "objects": 200,
-      "convergence_secs": 16.694341045
+      "convergence_secs": 19.176741336
     },
     {
       "name": "warm-up delete",
       "kind": "load",
-      "wall_secs": 16.304092526,
+      "wall_secs": 17.793502612,
       "usage": {
-        "samples": 65,
-        "rss_peak_mib": 50.296875,
-        "rss_median_mib": 50.296875,
-        "cpu_seconds": 1.38,
-        "cpu_mean_millicores": 86.25117532320334,
-        "cpu_peak_millicores": 2483.4878600203665,
-        "rss_slope_mib_per_min": 1.3589401752847712,
-        "fds_max": 27,
-        "threads_max": 17
+        "samples": 71,
+        "rss_peak_mib": 42.6328125,
+        "rss_median_mib": 42.6328125,
+        "cpu_seconds": 2.6099999999999977,
+        "cpu_mean_millicores": 149.14907726449806,
+        "cpu_peak_millicores": 2043.260070480693,
+        "rss_slope_mib_per_min": 1.1182509566641312,
+        "fds_max": 25,
+        "threads_max": 5
       },
-      "reconciles": 204.0,
+      "reconciles": 205.0,
       "reconcile_errors": 2.0,
-      "reconcile_p95_secs": 0.0048449999999999995,
-      "api_requests": 1096.5653024913333,
-      "api_requests_per_min": 4035.4235014649835,
+      "reconcile_p95_secs": 0.009930555555555557,
+      "api_requests": 1108.0688324626667,
+      "api_requests_per_min": 3736.4273576424957,
       "api_top": [
         [
           "PATCH angosrepositories",
@@ -202,52 +202,52 @@
         ],
         [
           "GET secrets",
-          17.0
+          21.0
         ],
         [
           "GET deployments",
-          16.0
-        ],
-        [
-          "LIST angosrepositories",
-          6.0
+          20.0
         ],
         [
           "PATCH angoslocalinstances",
+          7.0
+        ],
+        [
+          "APPLY secrets",
           6.0
         ]
       ],
       "objects": 200,
-      "convergence_secs": 16.272113091
+      "convergence_secs": 17.732420333
     },
     {
       "name": "warm-up 2 burst",
       "kind": "load",
-      "wall_secs": 17.101718575,
+      "wall_secs": 19.395936025,
       "usage": {
-        "samples": 68,
-        "rss_peak_mib": 53.54296875,
-        "rss_median_mib": 52.63671875,
-        "cpu_seconds": 3.170000000000001,
-        "cpu_mean_millicores": 189.2529706254325,
-        "cpu_peak_millicores": 2594.543260396462,
-        "rss_slope_mib_per_min": 1.6429881720523507,
-        "fds_max": 27,
-        "threads_max": 17
+        "samples": 78,
+        "rss_peak_mib": 44.703125,
+        "rss_median_mib": 44.1171875,
+        "cpu_seconds": 6.390000000000001,
+        "cpu_mean_millicores": 331.9819760393366,
+        "cpu_peak_millicores": 2240.4418778706836,
+        "rss_slope_mib_per_min": 2.459525643807252,
+        "fds_max": 25,
+        "threads_max": 5
       },
-      "reconciles": 921.0,
-      "reconcile_errors": 720.0,
-      "reconcile_p95_secs": 0.0048021405049396265,
-      "api_requests": 2172.2994271416665,
-      "api_requests_per_min": 7621.337297587941,
+      "reconciles": 913.0,
+      "reconcile_errors": 712.0,
+      "reconcile_p95_secs": 0.009703859060402683,
+      "api_requests": 2164.5346879916665,
+      "api_requests_per_min": 6695.839845630754,
       "api_top": [
         [
           "PATCH angosrepositories",
-          1115.0
+          1106.0
         ],
         [
           "PATCH events",
-          522.0
+          514.0
         ],
         [
           "POST events",
@@ -259,52 +259,52 @@
         ],
         [
           "LIST angosrepositories",
-          40.0
+          37.0
         ],
         [
           "GET secrets",
-          25.0
+          29.0
         ],
         [
           "GET deployments",
-          24.0
+          28.0
         ],
         [
           "PATCH angoslocalinstances",
-          11.0
+          13.0
         ]
       ],
       "objects": 200,
-      "convergence_secs": 17.066026424
+      "convergence_secs": 19.338384891
     },
     {
       "name": "warm-up 2 churn",
       "kind": "load",
-      "wall_secs": 16.727934535,
+      "wall_secs": 19.265180564,
       "usage": {
-        "samples": 67,
-        "rss_peak_mib": 54.30859375,
-        "rss_median_mib": 53.7890625,
-        "cpu_seconds": 3.0599999999999987,
-        "cpu_mean_millicores": 185.44989478704147,
-        "cpu_peak_millicores": 2717.885832711536,
-        "rss_slope_mib_per_min": 0.4365446962620575,
-        "fds_max": 27,
-        "threads_max": 17
+        "samples": 77,
+        "rss_peak_mib": 45.9375,
+        "rss_median_mib": 45.56640625,
+        "cpu_seconds": 7.370000000000001,
+        "cpu_mean_millicores": 387.8864494031329,
+        "cpu_peak_millicores": 2314.7693342535495,
+        "rss_slope_mib_per_min": 1.8840925423314323,
+        "fds_max": 25,
+        "threads_max": 5
       },
-      "reconciles": 803.0,
-      "reconcile_errors": 602.0,
-      "reconcile_p95_secs": 0.004779761904761905,
-      "api_requests": 1675.4240218216667,
-      "api_requests_per_min": 6009.435360891075,
+      "reconciles": 984.0,
+      "reconcile_errors": 781.0,
+      "reconcile_p95_secs": 0.009909547738693467,
+      "api_requests": 2049.5782731453332,
+      "api_requests_per_min": 6383.262071185433,
       "api_top": [
         [
           "PATCH angosrepositories",
-          1000.0
+          1180.0
         ],
         [
           "PATCH events",
-          804.0
+          983.0
         ],
         [
           "LIST angosrepositories",
@@ -312,48 +312,48 @@
         ],
         [
           "GET secrets",
-          13.0
+          17.0
         ],
         [
           "GET deployments",
-          12.0
+          16.0
         ],
         [
           "PATCH angoslocalinstances",
-          5.0
+          7.0
         ],
         [
           "APPLY secrets",
-          4.0
+          5.0
         ],
         [
           "PUT leases",
-          3.0
+          4.0
         ]
       ],
       "objects": 200,
-      "convergence_secs": 16.695798125
+      "convergence_secs": 19.213193369
     },
     {
       "name": "warm-up 2 delete",
       "kind": "load",
-      "wall_secs": 16.316807818,
+      "wall_secs": 17.821219696,
       "usage": {
-        "samples": 66,
-        "rss_peak_mib": 55.05859375,
-        "rss_median_mib": 55.05859375,
-        "cpu_seconds": 1.4499999999999993,
-        "cpu_mean_millicores": 89.225842783721,
-        "cpu_peak_millicores": 2437.6517125991827,
-        "rss_slope_mib_per_min": 0.2026964725386407,
-        "fds_max": 27,
-        "threads_max": 17
+        "samples": 72,
+        "rss_peak_mib": 46.09375,
+        "rss_median_mib": 46.09375,
+        "cpu_seconds": 2.8900000000000006,
+        "cpu_mean_millicores": 162.81539284816125,
+        "cpu_peak_millicores": 2163.091083114861,
+        "rss_slope_mib_per_min": 0.2580383044805678,
+        "fds_max": 25,
+        "threads_max": 5
       },
-      "reconciles": 204.0,
+      "reconciles": 205.0,
       "reconcile_errors": 2.0,
-      "reconcile_p95_secs": 0.0048693467336683414,
-      "api_requests": 1094.5610640606667,
-      "api_requests_per_min": 4024.908828747228,
+      "reconcile_p95_secs": 0.009869186046511628,
+      "api_requests": 1105.0595934346666,
+      "api_requests_per_min": 3720.4847219835315,
       "api_top": [
         [
           "PATCH angosrepositories",
@@ -373,44 +373,44 @@
         ],
         [
           "GET secrets",
-          17.0
+          21.0
         ],
         [
           "GET deployments",
-          16.0
-        ],
-        [
-          "LIST angosrepositories",
-          6.0
+          20.0
         ],
         [
           "PATCH angoslocalinstances",
+          7.0
+        ],
+        [
+          "APPLY secrets",
           6.0
         ]
       ],
       "objects": 200,
-      "convergence_secs": 16.284840765
+      "convergence_secs": 17.768869771
     },
     {
       "name": "baseline",
       "kind": "idle",
-      "wall_secs": 30.03541642,
+      "wall_secs": 30.089003064,
       "usage": {
         "samples": 120,
-        "rss_peak_mib": 55.05859375,
-        "rss_median_mib": 55.05859375,
+        "rss_peak_mib": 46.09375,
+        "rss_median_mib": 46.09375,
         "cpu_seconds": 0.0,
         "cpu_mean_millicores": 0.0,
         "cpu_peak_millicores": 0.0,
         "rss_slope_mib_per_min": 0.0,
-        "fds_max": 27,
-        "threads_max": 17
+        "fds_max": 25,
+        "threads_max": 5
       },
       "reconciles": 0.0,
       "reconcile_errors": 0.0,
       "reconcile_p95_secs": null,
-      "api_requests": 15.988194526666668,
-      "api_requests_per_min": 31.93868392519527,
+      "api_requests": 16.970332312,
+      "api_requests_per_min": 33.84026837161148,
       "api_top": [
         [
           "PUT leases",
@@ -431,6 +431,10 @@
         [
           "GET endpointslices",
           1.0
+        ],
+        [
+          "LIST services",
+          1.0
         ]
       ],
       "objects": null,
@@ -439,31 +443,31 @@
     {
       "name": "cycle burst",
       "kind": "load",
-      "wall_secs": 17.104402928,
+      "wall_secs": 19.400333944,
       "usage": {
-        "samples": 68,
-        "rss_peak_mib": 57.74609375,
-        "rss_median_mib": 57.3046875,
-        "cpu_seconds": 3.460000000000001,
-        "cpu_mean_millicores": 206.55768088783663,
-        "cpu_peak_millicores": 2555.7220484233494,
-        "rss_slope_mib_per_min": 1.7104326079519556,
-        "fds_max": 27,
-        "threads_max": 17
+        "samples": 78,
+        "rss_peak_mib": 48.34765625,
+        "rss_median_mib": 48.109375,
+        "cpu_seconds": 7.07,
+        "cpu_mean_millicores": 367.35066261457456,
+        "cpu_peak_millicores": 2239.590468486913,
+        "rss_slope_mib_per_min": 2.65956196801395,
+        "fds_max": 26,
+        "threads_max": 5
       },
-      "reconciles": 916.0,
-      "reconcile_errors": 715.0,
-      "reconcile_p95_secs": 0.004807734806629833,
-      "api_requests": 2164.2985323573334,
-      "api_requests_per_min": 7592.075121713948,
+      "reconciles": 1002.0,
+      "reconcile_errors": 801.0,
+      "reconcile_p95_secs": 0.009644615384615383,
+      "api_requests": 2342.5332220186665,
+      "api_requests_per_min": 7244.823399784256,
       "api_top": [
         [
           "PATCH angosrepositories",
-          1110.0
+          1195.0
         ],
         [
           "PATCH events",
-          517.0
+          603.0
         ],
         [
           "POST events",
@@ -475,44 +479,44 @@
         ],
         [
           "LIST angosrepositories",
-          40.0
+          37.0
         ],
         [
           "GET secrets",
-          25.0
+          29.0
         ],
         [
           "GET deployments",
-          24.0
+          28.0
         ],
         [
           "PATCH angoslocalinstances",
-          11.0
+          13.0
         ]
       ],
       "objects": 200,
-      "convergence_secs": 17.071323798
+      "convergence_secs": 19.341336824
     },
     {
       "name": "cycle loaded",
       "kind": "idle",
-      "wall_secs": 30.033421874,
+      "wall_secs": 30.053218232,
       "usage": {
-        "samples": 120,
-        "rss_peak_mib": 57.74609375,
-        "rss_median_mib": 57.74609375,
+        "samples": 121,
+        "rss_peak_mib": 48.34765625,
+        "rss_median_mib": 48.34765625,
         "cpu_seconds": 0.0,
         "cpu_mean_millicores": 0.0,
         "cpu_peak_millicores": 0.0,
         "rss_slope_mib_per_min": 0.0,
-        "fds_max": 27,
-        "threads_max": 17
+        "fds_max": 25,
+        "threads_max": 5
       },
       "reconciles": 0.0,
       "reconcile_errors": 0.0,
       "reconcile_p95_secs": null,
-      "api_requests": 15.988859375333334,
-      "api_requests_per_min": 31.94213321894218,
+      "api_requests": 15.982260589333334,
+      "api_requests_per_min": 31.90791841184405,
       "api_top": [
         [
           "PUT leases",
@@ -541,31 +545,31 @@
     {
       "name": "cycle churn",
       "kind": "load",
-      "wall_secs": 16.743568691,
+      "wall_secs": 19.338894919,
       "usage": {
-        "samples": 67,
-        "rss_peak_mib": 57.83984375,
-        "rss_median_mib": 57.83984375,
-        "cpu_seconds": 3.0,
-        "cpu_mean_millicores": 181.81778257938905,
-        "cpu_peak_millicores": 2836.0205866654537,
-        "rss_slope_mib_per_min": 0.05836635059927877,
-        "fds_max": 27,
-        "threads_max": 17
+        "samples": 77,
+        "rss_peak_mib": 49.109375,
+        "rss_median_mib": 49.1015625,
+        "cpu_seconds": 7.210000000000001,
+        "cpu_mean_millicores": 379.4733329380538,
+        "cpu_peak_millicores": 2198.497529200553,
+        "rss_slope_mib_per_min": 1.0535195092769019,
+        "fds_max": 25,
+        "threads_max": 5
       },
-      "reconciles": 803.0,
-      "reconcile_errors": 602.0,
-      "reconcile_p95_secs": 0.0048159722222222215,
-      "api_requests": 1677.4188104363334,
-      "api_requests_per_min": 6010.972361004422,
+      "reconciles": 979.0,
+      "reconcile_errors": 777.0,
+      "reconcile_p95_secs": 0.009909268929503917,
+      "api_requests": 2041.5537016936667,
+      "api_requests_per_min": 6334.034215226711,
       "api_top": [
         [
           "PATCH angosrepositories",
-          1000.0
+          1175.0
         ],
         [
           "PATCH events",
-          804.0
+          979.0
         ],
         [
           "LIST angosrepositories",
@@ -573,48 +577,48 @@
         ],
         [
           "GET secrets",
-          13.0
+          17.0
         ],
         [
           "GET deployments",
-          12.0
+          16.0
         ],
         [
           "PATCH angoslocalinstances",
-          5.0
+          7.0
         ],
         [
           "PUT leases",
-          4.0
+          5.0
         ],
         [
           "APPLY secrets",
-          4.0
+          5.0
         ]
       ],
       "objects": 200,
-      "convergence_secs": 16.711500469
+      "convergence_secs": 19.28301189
     },
     {
       "name": "cycle delete",
       "kind": "load",
-      "wall_secs": 16.326368249,
+      "wall_secs": 17.847597391,
       "usage": {
-        "samples": 65,
-        "rss_peak_mib": 58.37109375,
-        "rss_median_mib": 58.37109375,
-        "cpu_seconds": 1.3500000000000014,
-        "cpu_mean_millicores": 84.37109460440706,
-        "cpu_peak_millicores": 2439.0804666640797,
-        "rss_slope_mib_per_min": 0.2008654303537973,
-        "fds_max": 27,
-        "threads_max": 17
+        "samples": 72,
+        "rss_peak_mib": 49.3828125,
+        "rss_median_mib": 49.3828125,
+        "cpu_seconds": 2.9299999999999997,
+        "cpu_mean_millicores": 165.11205937809467,
+        "cpu_peak_millicores": 2042.9524667331052,
+        "rss_slope_mib_per_min": 0.48940159529141586,
+        "fds_max": 26,
+        "threads_max": 5
       },
-      "reconciles": 204.0,
+      "reconciles": 205.0,
       "reconcile_errors": 2.0,
-      "reconcile_p95_secs": 0.0048693467336683414,
-      "api_requests": 1094.5578772503334,
-      "api_requests_per_min": 4022.540202046621,
+      "reconcile_p95_secs": 0.018437500000000002,
+      "api_requests": 1108.0508008696668,
+      "api_requests_per_min": 3725.0418975556554,
       "api_top": [
         [
           "PATCH angosrepositories",
@@ -634,44 +638,44 @@
         ],
         [
           "GET secrets",
-          17.0
+          21.0
         ],
         [
           "GET deployments",
-          16.0
-        ],
-        [
-          "LIST angosrepositories",
-          6.0
+          20.0
         ],
         [
           "PATCH angoslocalinstances",
+          7.0
+        ],
+        [
+          "APPLY secrets",
           6.0
         ]
       ],
       "objects": 200,
-      "convergence_secs": 16.292575642
+      "convergence_secs": 17.783795947
     },
     {
       "name": "final",
       "kind": "idle",
-      "wall_secs": 30.037737886,
+      "wall_secs": 30.056738146,
       "usage": {
         "samples": 120,
-        "rss_peak_mib": 58.37109375,
-        "rss_median_mib": 58.37109375,
+        "rss_peak_mib": 49.38671875,
+        "rss_median_mib": 49.3828125,
         "cpu_seconds": 0.0,
         "cpu_mean_millicores": 0.0,
         "cpu_peak_millicores": 0.0,
-        "rss_slope_mib_per_min": 0.0,
-        "fds_max": 27,
-        "threads_max": 17
+        "rss_slope_mib_per_min": 0.0018718627570721896,
+        "fds_max": 25,
+        "threads_max": 5
       },
       "reconciles": 0.0,
       "reconcile_errors": 0.0,
       "reconcile_p95_secs": null,
-      "api_requests": 15.987420704666668,
-      "api_requests_per_min": 31.934669844998062,
+      "api_requests": 22.981087284666668,
+      "api_requests_per_min": 45.87541170908799,
       "api_top": [
         [
           "PUT leases",
@@ -692,12 +696,24 @@
         [
           "GET endpointslices",
           1.0
+        ],
+        [
+          "WATCH angosidentities",
+          1.0
+        ],
+        [
+          "WATCH angoslocalinstances",
+          1.0
+        ],
+        [
+          "WATCH angosmaintenances",
+          1.0
         ]
       ],
       "objects": null,
       "convergence_secs": null
     }
   ],
-  "measured_at": "2026-10-16T15:02:17.819182256Z",
-  "kit_version": "0.17.0"
+  "measured_at": "2026-12-14T20:37:59.500803556Z",
+  "kit_version": "0.38.0"
 }
